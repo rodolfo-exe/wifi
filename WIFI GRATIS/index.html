@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WiFi Gratis 🐒</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #0f172a, #1e293b);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #f8fafc;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 500px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .image-wrapper {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      background: rgba(255, 255, 255, 0.05);
+      overflow: hidden;
+    }
+
+    .image-wrapper img {
+      width: 100%;
+      height: auto;
+      max-height: 80vh; /* limita el alto en pantallas pequeñas */
+      object-fit: contain; /* ✅ muestra toda la imagen completa */
+      border-radius: 15px;
+      transition: transform 0.3s ease;
+    }
+
+    .image-wrapper img:hover {
+      transform: scale(1.02);
+    }
+
+    h1 {
+      font-size: 1.6rem;
+      margin-bottom: 8px;
+      color: #fff;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    footer {
+      margin-top: 25px;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 1.3rem;
+      }
+      p {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="image-wrapper">
+      <!-- 🔹 Asegúrate de que la imagen esté en la carpeta "img" junto a este archivo -->
+      <img src="img/Chimpance Gracioso.jpeg" alt="Chimpancé gracioso burlón">
+    </div>
+
+    <h1>¡Toma tu wifi Gratis!</h1>
+    <p>Comprate megas pobre 😂  
+      Bromita, ¡Gracias por visitar esta pagina!</p>
+
+    <footer>
+      © 2025 — Proyecto WiFi Gratis en proceso.
+    </footer>
+  </div>
+</body>
+</html>
